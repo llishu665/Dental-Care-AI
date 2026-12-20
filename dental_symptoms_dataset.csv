@@ -1,0 +1,16 @@
+Age,Tooth_Pain,Gum_Bleeding,Sensitivity,Swelling,Cavity_History,Oral_Hygiene,Pattern
+22,1,0,0,0,1,1,Toothache / Cavity Pattern
+35,0,1,0,0,0,2,Gum Symptom Pattern
+28,0,0,1,0,0,0,Sensitivity Pattern
+45,1,1,1,1,1,2,Mixed Symptom Pattern
+19,0,0,0,0,0,0,Healthy / Low Symptom Pattern
+31,1,0,1,0,1,1,Toothache / Cavity Pattern
+40,0,1,0,1,0,2,Gum Symptom Pattern
+25,0,0,1,0,0,1,Sensitivity Pattern
+50,1,1,0,1,1,2,Mixed Symptom Pattern
+21,0,0,0,0,0,0,Healthy / Low Symptom Pattern
+33,1,0,0,0,1,1,Toothache / Cavity Pattern
+29,0,1,0,0,0,2,Gum Symptom Pattern
+24,0,0,1,0,0,0,Sensitivity Pattern
+48,1,1,1,0,1,2,Mixed Symptom Pattern
+20,0,0,0,0,0,0,Healthy / Low Symptom Pattern
